@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-10T07:01:14.045Z",
+  "updated_at": "2026-12-10T07:03:14.397Z",
   "raw_total": 2988,
   "deduped_total": 2984,
+  "output_total": 500,
   "protos": {
     "vless": 1350,
     "ss": 639,
@@ -11,6 +12,24 @@
     "https": 46,
     "socks5": 1,
     "hy2": 219
+  },
+  "test": {
+    "tested": 2918,
+    "parse_ok": 2918,
+    "parse_fail": 66,
+    "parse_fail_by_proto": {
+      "vless": 66
+    },
+    "invalid_dropped": 0,
+    "alive": 2336,
+    "median_delay_ms": 352,
+    "min_delay_ms": 25,
+    "duration_ms": 91258,
+    "concurrency": 50,
+    "retries": 1,
+    "timeout_ms": 5000,
+    "test_url": "http://www.gstatic.com/generate_204",
+    "selected": 500
   },
   "sources": [
     {
