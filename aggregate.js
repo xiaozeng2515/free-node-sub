@@ -2,6 +2,11 @@
 // node-aggregator: aggregate public free-node subscriptions into one
 // Shadowrocket-compatible base64 subscription. Zero dependencies (Node >= 18).
 // Usage: node aggregate.js [--out sub.txt] [--stats stats.json]
+//        node aggregate.js --test --top 500 [--sing-box ./sing-box]
+//          [--concurrency 50] [--timeout 5000] [--retries 1]
+//          Delay-test every node via sing-box and keep only the fastest
+//          --top alive nodes. If testing fails entirely, the previous
+//          output file is kept untouched (never an empty subscription).
 // Idempotent; a failing source is skipped, never crashes the run.
 'use strict';
 const fs = require('fs');
@@ -71,8 +76,11 @@ async function fetchSource(src) {
 
 async function main() {
   const args = process.argv.slice(2);
-  const outPath = path.resolve(args.includes('--out') ? args[args.indexOf('--out') + 1] : path.join(__dirname, 'sub.txt'));
-  const statsPath = path.resolve(args.includes('--stats') ? args[args.indexOf('--stats') + 1] : path.join(__dirname, 'stats.json'));
+  const get = (name, dflt) => (args.includes(name) ? args[args.indexOf(name) + 1] : dflt);
+  const outPath = path.resolve(get('--out', path.join(__dirname, 'sub.txt')));
+  const statsPath = path.resolve(get('--stats', path.join(__dirname, 'stats.json')));
+  const doTest = args.includes('--test');
+  const top = Number(get('--top', '500'));
 
   const results = await Promise.all(SOURCES.map(async (src) => {
     try { return await fetchSource(src); }
@@ -100,13 +108,55 @@ async function main() {
     process.exitCode = 1;
     return;
   }
-  const b64 = Buffer.from(merged.join('\n'), 'utf8').toString('base64');
+
+  let output = merged;
+  let testStats = null;
+  if (doTest) {
+    try {
+      const { testNodes } = require('./test-nodes.js');
+      const { ranked, stats } = await testNodes(merged, {
+        singBox: get('--sing-box', process.env.SING_BOX || 'sing-box'),
+        concurrency: Number(get('--concurrency', '50')),
+        timeoutMs: Number(get('--timeout', '5000')),
+        retries: Number(get('--retries', '1')),
+        detourProxyUrl: args.includes('--detour-from-env')
+          ? (process.env.https_proxy || process.env.HTTPS_PROXY) : undefined,
+      });
+      testStats = { ...stats, selected: Math.min(top, ranked.length) };
+      if (ranked.length === 0) throw new Error('delay test found no alive nodes');
+      output = ranked.slice(0, top).map((r) => r.uri);
+      console.log(`selected fastest ${output.length} of ${ranked.length} alive nodes`);
+    } catch (e) {
+      // Never replace a good subscription with an empty/untested one.
+      testStats = { error: String(e && e.message || e), selected: 0 };
+      if (fs.existsSync(outPath) && fs.statSync(outPath).size > 0) {
+        console.error(`delay test failed (${testStats.error}); keeping previous ${outPath} untouched`);
+        const stats = {
+          updated_at: new Date().toISOString(),
+          raw_total: rawTotal,
+          deduped_total: merged.length,
+          protos: mergedProtos,
+          test: testStats,
+          sources: results.map(({ nodes, ...rest }) => rest),
+        };
+        fs.writeFileSync(statsPath, JSON.stringify(stats, null, 2) + '\n');
+        process.exitCode = 1;
+        return;
+      }
+      console.error(`delay test failed (${testStats.error}); no previous output, writing first ${top} untested`);
+      output = merged.slice(0, top);
+    }
+  }
+
+  const b64 = Buffer.from(output.join('\n'), 'utf8').toString('base64');
   fs.writeFileSync(outPath, b64 + '\n');
   const stats = {
     updated_at: new Date().toISOString(),
     raw_total: rawTotal,
     deduped_total: merged.length,
+    output_total: output.length,
     protos: mergedProtos,
+    ...(testStats ? { test: testStats } : {}),
     sources: results.map(({ nodes, ...rest }) => rest),
   };
   fs.writeFileSync(statsPath, JSON.stringify(stats, null, 2) + '\n');

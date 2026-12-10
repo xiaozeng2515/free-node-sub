@@ -8,12 +8,23 @@ permissions:
 jobs:
   aggregate:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node aggregate.js
+      - name: download sing-box (official release)
+        env:
+          SING_BOX_VERSION: v1.14.8
+        run: |
+          curl -fsSL -o sing-box.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/${SING_BOX_VERSION}/sing-box-${SING_BOX_VERSION#v}-linux-amd64.tar.gz"
+          mkdir -p sing-box-bin
+          tar -xzf sing-box.tar.gz -C sing-box-bin --strip-components=1
+          ./sing-box-bin/sing-box version
+      - name: aggregate, delay-test, keep fastest 500
+        run: node aggregate.js --test --top 500 --sing-box ./sing-box-bin/sing-box --concurrency 50 --timeout 5000 --retries 1
       - name: commit if changed
         run: |
           git config user.name "github-actions[bot]"
