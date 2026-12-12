@@ -1,21 +1,22 @@
 {
-  "updated_at": "2026-12-12T11:24:12.382Z",
-  "raw_total": 2521,
-  "deduped_total": 2507,
+  "updated_at": "2026-12-12T11:53:49.561Z",
+  "raw_total": 2489,
+  "deduped_total": 2475,
   "output_total": 500,
   "protos": {
-    "vless": 1135,
-    "ss": 372,
+    "vless": 1108,
+    "ss": 349,
     "hysteria2": 39,
     "ssr": 1,
-    "vmess": 710,
-    "trojan": 37,
-    "hy2": 191,
-    "https": 22
+    "vmess": 750,
+    "trojan": 35,
+    "hy2": 173,
+    "https": 18,
+    "socks5": 2
   },
   "test": {
-    "tested": 2445,
-    "parse_ok": 2448,
+    "tested": 2413,
+    "parse_ok": 2416,
     "parse_fail": 59,
     "parse_fail_by_proto": {
       "vless": 57,
@@ -23,10 +24,10 @@
       "hy2": 1
     },
     "invalid_dropped": 3,
-    "alive": 1925,
-    "median_delay_ms": 226,
-    "min_delay_ms": 19,
-    "duration_ms": 77208,
+    "alive": 1939,
+    "median_delay_ms": 231,
+    "min_delay_ms": 11,
+    "duration_ms": 75217,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -109,11 +110,12 @@
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 4460,
+      "bytes": 4432,
       "count": 26,
       "protos": {
-        "https": 22,
-        "vless": 4
+        "https": 18,
+        "vless": 6,
+        "socks5": 2
       }
     },
     {
@@ -149,14 +151,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 519556,
-      "count": 1747,
+      "bytes": 518164,
+      "count": 1715,
       "protos": {
-        "vless": 664,
-        "ss": 189,
-        "vmess": 690,
-        "hy2": 190,
-        "trojan": 14
+        "hy2": 172,
+        "ss": 166,
+        "vless": 635,
+        "vmess": 730,
+        "trojan": 12
       }
     }
   ]
