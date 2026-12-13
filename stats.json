@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-13T12:24:29.624Z",
-  "raw_total": 2715,
-  "deduped_total": 2711,
+  "updated_at": "2026-12-13T13:24:19.452Z",
+  "raw_total": 2716,
+  "deduped_total": 2658,
   "output_total": 500,
   "protos": {
-    "ss": 503,
-    "vless": 1149,
-    "hysteria2": 104,
-    "vmess": 632,
-    "trojan": 61,
+    "vless": 1098,
+    "ss": 502,
+    "trojan": 62,
+    "vmess": 633,
+    "hysteria2": 100,
     "https": 45,
     "tuic": 1,
-    "hy2": 215,
-    "ssr": 1
+    "ssr": 2,
+    "hy2": 215
   },
   "test": {
-    "tested": 2546,
-    "parse_ok": 2551,
-    "parse_fail": 160,
+    "tested": 2541,
+    "parse_ok": 2546,
+    "parse_fail": 112,
     "parse_fail_by_proto": {
       "tuic": 1,
-      "vless": 157,
-      "hy2": 1,
-      "ssr": 1
+      "ssr": 2,
+      "vless": 108,
+      "hy2": 1
     },
     "invalid_dropped": 5,
-    "alive": 1984,
-    "median_delay_ms": 339,
-    "min_delay_ms": 20,
-    "duration_ms": 92922,
+    "alive": 1966,
+    "median_delay_ms": 295,
+    "min_delay_ms": 30,
+    "duration_ms": 85482,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -41,12 +41,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 3700,
-      "count": 12,
+      "bytes": 2676,
+      "count": 10,
       "protos": {
-        "ss": 3,
-        "vless": 8,
-        "hysteria2": 1
+        "vless": 5,
+        "ss": 4,
+        "trojan": 1
       }
     },
     {
@@ -54,16 +54,17 @@
       "url": "https://blog.ermao.net/sub/v2ray/ermao.net",
       "ok": true,
       "format": "plain-uri",
-      "bytes": 66880,
-      "count": 387,
+      "bytes": 69186,
+      "count": 390,
       "protos": {
-        "vmess": 10,
-        "hysteria2": 67,
-        "vless": 161,
-        "ss": 106,
-        "trojan": 17,
+        "vmess": 14,
+        "hysteria2": 73,
+        "vless": 146,
+        "ss": 111,
+        "trojan": 18,
         "https": 25,
-        "tuic": 1
+        "tuic": 1,
+        "ssr": 2
       }
     },
     {
