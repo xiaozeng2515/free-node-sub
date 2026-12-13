@@ -1,33 +1,34 @@
 {
-  "updated_at": "2026-12-13T03:24:13.677Z",
-  "raw_total": 2788,
-  "deduped_total": 2726,
+  "updated_at": "2026-12-13T04:24:22.576Z",
+  "raw_total": 2900,
+  "deduped_total": 2890,
   "output_total": 500,
   "protos": {
-    "vless": 1209,
-    "ss": 491,
-    "hysteria2": 113,
-    "trojan": 60,
-    "vmess": 625,
-    "https": 43,
+    "vless": 1280,
+    "hysteria2": 121,
+    "ss": 571,
+    "vmess": 626,
+    "trojan": 64,
+    "https": 45,
     "tuic": 1,
     "hy2": 181,
-    "socks5": 3
+    "ssr": 1
   },
   "test": {
-    "tested": 2656,
-    "parse_ok": 2660,
-    "parse_fail": 66,
+    "tested": 2800,
+    "parse_ok": 2805,
+    "parse_fail": 85,
     "parse_fail_by_proto": {
       "tuic": 1,
-      "vless": 64,
-      "hy2": 1
+      "vless": 82,
+      "hy2": 1,
+      "ssr": 1
     },
-    "invalid_dropped": 4,
-    "alive": 2053,
-    "median_delay_ms": 275,
-    "min_delay_ms": 30,
-    "duration_ms": 76557,
+    "invalid_dropped": 5,
+    "alive": 2185,
+    "median_delay_ms": 323,
+    "min_delay_ms": 24,
+    "duration_ms": 86124,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -40,13 +41,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 3832,
+      "bytes": 3840,
       "count": 13,
       "protos": {
-        "vless": 7,
-        "ss": 3,
+        "vless": 8,
         "hysteria2": 1,
-        "trojan": 2
+        "ss": 4
       }
     },
     {
@@ -99,12 +99,14 @@
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 17704,
-      "count": 62,
+      "bytes": 18572,
+      "count": 57,
       "protos": {
-        "vless": 56,
-        "hysteria2": 3,
-        "ss": 3
+        "vless": 44,
+        "hysteria2": 2,
+        "ss": 9,
+        "ssr": 1,
+        "vmess": 1
       }
     },
     {
@@ -112,12 +114,11 @@
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 4684,
-      "count": 27,
+      "bytes": 5292,
+      "count": 30,
       "protos": {
-        "https": 18,
-        "socks5": 3,
-        "vless": 6
+        "vless": 10,
+        "https": 20
       }
     },
     {
@@ -125,12 +126,13 @@
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 7604,
-      "count": 26,
+      "bytes": 31960,
+      "count": 140,
       "protos": {
-        "vless": 15,
-        "ss": 10,
-        "trojan": 1
+        "ss": 82,
+        "vless": 44,
+        "trojan": 7,
+        "hysteria2": 7
       }
     },
     {
