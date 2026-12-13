@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-13T04:24:22.576Z",
-  "raw_total": 2900,
-  "deduped_total": 2890,
+  "updated_at": "2026-12-13T04:38:22.213Z",
+  "raw_total": 2756,
+  "deduped_total": 2746,
   "output_total": 500,
   "protos": {
-    "vless": 1280,
-    "hysteria2": 121,
-    "ss": 571,
-    "vmess": 626,
-    "trojan": 64,
+    "vless": 1168,
+    "hysteria2": 99,
+    "ss": 561,
+    "vmess": 623,
+    "trojan": 60,
     "https": 45,
     "tuic": 1,
-    "hy2": 181,
+    "hy2": 188,
     "ssr": 1
   },
   "test": {
-    "tested": 2800,
-    "parse_ok": 2805,
-    "parse_fail": 85,
+    "tested": 2572,
+    "parse_ok": 2578,
+    "parse_fail": 168,
     "parse_fail_by_proto": {
       "tuic": 1,
-      "vless": 82,
+      "vless": 165,
       "hy2": 1,
       "ssr": 1
     },
-    "invalid_dropped": 5,
-    "alive": 2185,
-    "median_delay_ms": 323,
-    "min_delay_ms": 24,
-    "duration_ms": 86124,
+    "invalid_dropped": 6,
+    "alive": 2118,
+    "median_delay_ms": 258,
+    "min_delay_ms": 16,
+    "duration_ms": 66904,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -71,14 +71,12 @@
       "url": "https://raw.githubusercontent.com/free18/v2ray/main/v.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 114797,
-      "count": 301,
+      "bytes": 54021,
+      "count": 153,
       "protos": {
-        "vless": 257,
-        "vmess": 2,
-        "trojan": 10,
-        "ss": 10,
-        "hysteria2": 22
+        "vless": 148,
+        "trojan": 3,
+        "vmess": 2
       }
     },
     {
@@ -155,14 +153,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 489020,
-      "count": 1661,
+      "bytes": 487840,
+      "count": 1665,
       "protos": {
-        "hy2": 180,
-        "trojan": 25,
-        "vless": 668,
+        "hy2": 187,
+        "trojan": 28,
+        "vless": 665,
         "ss": 192,
-        "vmess": 596
+        "vmess": 593
       }
     }
   ]
