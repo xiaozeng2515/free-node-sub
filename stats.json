@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14T03:24:07.145Z",
-  "raw_total": 2666,
-  "deduped_total": 2608,
+  "updated_at": "2026-12-14T04:24:08.013Z",
+  "raw_total": 2658,
+  "deduped_total": 2641,
   "output_total": 500,
   "protos": {
-    "vless": 1023,
-    "ss": 534,
+    "ss": 537,
+    "vless": 1051,
     "trojan": 91,
+    "vmess": 628,
     "hysteria2": 86,
-    "vmess": 626,
     "https": 44,
     "tuic": 1,
     "ssr": 1,
@@ -16,8 +16,8 @@
     "hy2": 198
   },
   "test": {
-    "tested": 2491,
-    "parse_ok": 2496,
+    "tested": 2524,
+    "parse_ok": 2529,
     "parse_fail": 112,
     "parse_fail_by_proto": {
       "tuic": 1,
@@ -25,10 +25,10 @@
       "vless": 110
     },
     "invalid_dropped": 5,
-    "alive": 2026,
-    "median_delay_ms": 308,
-    "min_delay_ms": 16,
-    "duration_ms": 68603,
+    "alive": 2041,
+    "median_delay_ms": 330,
+    "min_delay_ms": 23,
+    "duration_ms": 72922,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -44,10 +44,9 @@
       "bytes": 5904,
       "count": 18,
       "protos": {
-        "vless": 12,
         "ss": 4,
-        "trojan": 1,
-        "hysteria2": 1
+        "vless": 13,
+        "trojan": 1
       }
     },
     {
@@ -98,14 +97,14 @@
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 18592,
-      "count": 58,
+      "bytes": 18260,
+      "count": 50,
       "protos": {
-        "vless": 48,
+        "vless": 38,
         "trojan": 1,
-        "hysteria2": 2,
-        "vmess": 1,
-        "ss": 6
+        "ss": 8,
+        "hysteria2": 1,
+        "vmess": 2
       }
     },
     {
