@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-15T00:24:18.077Z",
-  "raw_total": 2939,
-  "deduped_total": 2934,
+  "updated_at": "2026-12-15T01:24:28.357Z",
+  "raw_total": 2962,
+  "deduped_total": 2903,
   "output_total": 500,
   "protos": {
-    "vless": 1323,
-    "ss": 619,
-    "vmess": 583,
-    "trojan": 106,
-    "hysteria2": 78,
+    "trojan": 108,
+    "vless": 1297,
+    "ss": 608,
+    "vmess": 584,
+    "hysteria2": 79,
     "https": 40,
-    "tuic": 1,
-    "ssr": 1,
+    "tuic": 2,
+    "ssr": 2,
     "socks5": 4,
     "hy2": 179
   },
   "test": {
-    "tested": 2874,
-    "parse_ok": 2878,
-    "parse_fail": 56,
+    "tested": 2847,
+    "parse_ok": 2851,
+    "parse_fail": 52,
     "parse_fail_by_proto": {
-      "vless": 54,
-      "tuic": 1,
-      "ssr": 1
+      "tuic": 2,
+      "ssr": 2,
+      "vless": 48
     },
     "invalid_dropped": 4,
-    "alive": 2279,
-    "median_delay_ms": 234,
-    "min_delay_ms": 10,
-    "duration_ms": 78286,
+    "alive": 2220,
+    "median_delay_ms": 343,
+    "min_delay_ms": 28,
+    "duration_ms": 88424,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -41,13 +41,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 4544,
-      "count": 12,
+      "bytes": 4616,
+      "count": 14,
       "protos": {
-        "vless": 8,
-        "ss": 1,
-        "vmess": 1,
-        "trojan": 2
+        "trojan": 2,
+        "vless": 10,
+        "ss": 2
       }
     },
     {
@@ -55,15 +54,17 @@
       "url": "https://blog.ermao.net/sub/v2ray/ermao.net",
       "ok": true,
       "format": "plain-uri",
-      "bytes": 65190,
-      "count": 375,
+      "bytes": 69579,
+      "count": 389,
       "protos": {
-        "vmess": 13,
-        "hysteria2": 55,
-        "vless": 150,
-        "ss": 111,
-        "trojan": 21,
-        "https": 25
+        "vmess": 11,
+        "hysteria2": 57,
+        "vless": 170,
+        "ss": 100,
+        "trojan": 23,
+        "https": 25,
+        "tuic": 1,
+        "ssr": 2
       }
     },
     {
@@ -86,11 +87,12 @@
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 6220,
-      "count": 15,
+      "bytes": 8880,
+      "count": 22,
       "protos": {
-        "vless": 12,
-        "trojan": 3
+        "vless": 15,
+        "trojan": 3,
+        "vmess": 4
       }
     },
     {
