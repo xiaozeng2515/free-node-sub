@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-16T18:24:19.818Z",
-  "raw_total": 3163,
-  "deduped_total": 3156,
+  "updated_at": "2026-12-16T19:24:13.644Z",
+  "raw_total": 3216,
+  "deduped_total": 3209,
   "output_total": 500,
   "protos": {
-    "vmess": 1251,
-    "trojan": 108,
-    "vless": 972,
-    "ss": 606,
-    "hysteria2": 66,
+    "ss": 622,
+    "trojan": 103,
+    "vless": 965,
+    "vmess": 1312,
+    "hysteria2": 61,
     "https": 44,
     "tuic": 1,
-    "hy2": 108
+    "hy2": 101
   },
   "test": {
-    "tested": 3147,
-    "parse_ok": 3150,
-    "parse_fail": 6,
+    "tested": 3204,
+    "parse_ok": 3207,
+    "parse_fail": 2,
     "parse_fail_by_proto": {
       "tuic": 1,
-      "vless": 5
+      "vless": 1
     },
     "invalid_dropped": 3,
-    "alive": 2548,
-    "median_delay_ms": 321,
-    "min_delay_ms": 27,
-    "duration_ms": 84979,
+    "alive": 2678,
+    "median_delay_ms": 288,
+    "min_delay_ms": 42,
+    "duration_ms": 75978,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,13 +38,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 4616,
-      "count": 13,
+      "bytes": 3324,
+      "count": 10,
       "protos": {
-        "vmess": 1,
-        "trojan": 2,
-        "vless": 7,
-        "ss": 3
+        "ss": 1,
+        "trojan": 3,
+        "vless": 6
       }
     },
     {
@@ -137,14 +136,14 @@
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 104544,
-      "count": 337,
+      "bytes": 124212,
+      "count": 376,
       "protos": {
-        "ss": 189,
-        "vless": 76,
-        "vmess": 51,
-        "trojan": 7,
-        "hysteria2": 14
+        "ss": 209,
+        "vmess": 98,
+        "vless": 58,
+        "hysteria2": 9,
+        "trojan": 2
       }
     },
     {
@@ -152,14 +151,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 605816,
-      "count": 1903,
+      "bytes": 614552,
+      "count": 1920,
       "protos": {
-        "hy2": 108,
-        "ss": 120,
-        "trojan": 69,
-        "vless": 593,
-        "vmess": 1013
+        "hy2": 101,
+        "ss": 118,
+        "trojan": 68,
+        "vless": 605,
+        "vmess": 1028
       }
     }
   ]
