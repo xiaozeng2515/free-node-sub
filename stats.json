@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-21T13:23:54.522Z",
-  "raw_total": 3360,
-  "deduped_total": 3300,
+  "updated_at": "2026-12-21T14:23:57.511Z",
+  "raw_total": 3365,
+  "deduped_total": 3356,
   "output_total": 500,
   "protos": {
-    "vless": 902,
-    "ss": 921,
-    "vmess": 1270,
-    "hysteria2": 51,
-    "trojan": 41,
+    "vless": 915,
+    "vmess": 1303,
+    "ss": 933,
+    "hysteria2": 56,
+    "trojan": 39,
     "https": 49,
     "socks5": 2,
-    "hy2": 64
+    "hy2": 59
   },
   "test": {
-    "tested": 3289,
-    "parse_ok": 3292,
-    "parse_fail": 8,
+    "tested": 3344,
+    "parse_ok": 3347,
+    "parse_fail": 9,
     "parse_fail_by_proto": {
-      "vless": 8
+      "vless": 9
     },
     "invalid_dropped": 3,
-    "alive": 2971,
-    "median_delay_ms": 159,
-    "min_delay_ms": 18,
-    "duration_ms": 53504,
+    "alive": 2984,
+    "median_delay_ms": 161,
+    "min_delay_ms": 11,
+    "duration_ms": 55638,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -41,8 +41,8 @@
       "count": 9,
       "protos": {
         "vless": 5,
-        "ss": 2,
         "vmess": 1,
+        "ss": 2,
         "hysteria2": 1
       }
     },
@@ -92,13 +92,14 @@
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 20148,
-      "count": 59,
+      "bytes": 21080,
+      "count": 64,
       "protos": {
-        "vmess": 28,
-        "vless": 22,
+        "vless": 14,
+        "vmess": 36,
         "ss": 8,
-        "hysteria2": 1
+        "hysteria2": 5,
+        "trojan": 1
       }
     },
     {
@@ -148,14 +149,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 624712,
+      "bytes": 625656,
       "count": 1994,
       "protos": {
-        "hy2": 64,
-        "ss": 280,
-        "trojan": 26,
+        "hy2": 59,
+        "ss": 284,
+        "trojan": 23,
         "vless": 696,
-        "vmess": 928
+        "vmess": 932
       }
     }
   ]
