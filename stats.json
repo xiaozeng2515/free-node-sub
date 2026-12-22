@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-22T06:23:56.219Z",
-  "raw_total": 3323,
-  "deduped_total": 3312,
+  "updated_at": "2026-12-22T07:24:15.855Z",
+  "raw_total": 3259,
+  "deduped_total": 3248,
   "output_total": 500,
   "protos": {
-    "vmess": 1217,
-    "ss": 943,
-    "vless": 913,
-    "hysteria2": 56,
-    "trojan": 47,
+    "vmess": 1158,
+    "ss": 926,
+    "vless": 920,
+    "hysteria2": 57,
+    "trojan": 53,
     "https": 58,
     "socks5": 13,
     "http": 1,
-    "hy2": 64
+    "hy2": 62
   },
   "test": {
-    "tested": 3302,
-    "parse_ok": 3304,
-    "parse_fail": 8,
+    "tested": 3239,
+    "parse_ok": 3241,
+    "parse_fail": 7,
     "parse_fail_by_proto": {
-      "vless": 8
+      "vless": 7
     },
     "invalid_dropped": 2,
-    "alive": 2963,
-    "median_delay_ms": 175,
-    "min_delay_ms": 40,
-    "duration_ms": 51433,
+    "alive": 2864,
+    "median_delay_ms": 183,
+    "min_delay_ms": 21,
+    "duration_ms": 58721,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,12 +38,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 6616,
+      "bytes": 5668,
       "count": 16,
       "protos": {
-        "vmess": 9,
+        "vmess": 4,
         "ss": 6,
-        "vless": 1
+        "vless": 6
       }
     },
     {
@@ -136,14 +136,14 @@
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 182688,
-      "count": 539,
+      "bytes": 151836,
+      "count": 474,
       "protos": {
-        "ss": 323,
-        "vmess": 162,
-        "vless": 43,
-        "hysteria2": 10,
-        "trojan": 1
+        "ss": 309,
+        "vmess": 97,
+        "vless": 50,
+        "hysteria2": 11,
+        "trojan": 7
       }
     },
     {
@@ -151,14 +151,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 617464,
-      "count": 1991,
+      "bytes": 617600,
+      "count": 1992,
       "protos": {
-        "hy2": 64,
-        "ss": 309,
+        "hy2": 62,
+        "ss": 306,
         "trojan": 23,
-        "vless": 720,
-        "vmess": 875
+        "vless": 715,
+        "vmess": 886
       }
     }
   ]
