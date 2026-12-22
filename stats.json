@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T17:24:05.917Z",
+  "updated_at": "2026-12-22T18:24:18.224Z",
   "raw_total": 3192,
   "deduped_total": 3158,
   "output_total": 500,
   "protos": {
-    "vless": 945,
-    "vmess": 1069,
+    "vless": 986,
+    "vmess": 1030,
     "hysteria2": 50,
-    "ss": 898,
-    "trojan": 58,
+    "ss": 896,
+    "trojan": 57,
     "https": 62,
     "socks5": 16,
     "http": 1,
-    "hy2": 59
+    "hy2": 60
   },
   "test": {
     "tested": 3144,
@@ -22,10 +22,10 @@
       "vless": 11
     },
     "invalid_dropped": 3,
-    "alive": 2782,
+    "alive": 2771,
     "median_delay_ms": 172,
-    "min_delay_ms": 19,
-    "duration_ms": 58893,
+    "min_delay_ms": 11,
+    "duration_ms": 60944,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -149,14 +149,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 619336,
+      "bytes": 616944,
       "count": 1994,
       "protos": {
-        "hy2": 59,
-        "ss": 303,
-        "trojan": 21,
-        "vless": 739,
-        "vmess": 872
+        "hy2": 60,
+        "ss": 301,
+        "trojan": 20,
+        "vless": 780,
+        "vmess": 833
       }
     }
   ]
