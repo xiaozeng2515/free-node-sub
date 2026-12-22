@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T05:24:16.438Z",
+  "updated_at": "2026-12-22T06:23:56.219Z",
   "raw_total": 3323,
   "deduped_total": 3312,
   "output_total": 500,
   "protos": {
-    "vmess": 1204,
-    "ss": 927,
-    "vless": 942,
+    "vmess": 1217,
+    "ss": 943,
+    "vless": 913,
     "hysteria2": 56,
     "trojan": 47,
     "https": 58,
@@ -22,10 +22,10 @@
       "vless": 8
     },
     "invalid_dropped": 2,
-    "alive": 2967,
-    "median_delay_ms": 178,
-    "min_delay_ms": 9,
-    "duration_ms": 55711,
+    "alive": 2963,
+    "median_delay_ms": 175,
+    "min_delay_ms": 40,
+    "duration_ms": 51433,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,12 +38,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 6060,
+      "bytes": 6616,
       "count": 16,
       "protos": {
-        "vmess": 5,
-        "ss": 5,
-        "vless": 6
+        "vmess": 9,
+        "ss": 6,
+        "vless": 1
       }
     },
     {
@@ -151,14 +151,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 619960,
+      "bytes": 617464,
       "count": 1991,
       "protos": {
         "hy2": 64,
-        "ss": 294,
+        "ss": 309,
         "trojan": 23,
-        "vless": 744,
-        "vmess": 866
+        "vless": 720,
+        "vmess": 875
       }
     }
   ]
