@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-22T09:24:03.671Z",
-  "raw_total": 3256,
-  "deduped_total": 3245,
+  "updated_at": "2026-12-22T10:23:58.771Z",
+  "raw_total": 3260,
+  "deduped_total": 3216,
   "output_total": 500,
   "protos": {
-    "trojan": 57,
-    "vmess": 1179,
-    "vless": 905,
-    "ss": 917,
+    "vless": 914,
+    "vmess": 1158,
+    "ss": 903,
     "hysteria2": 57,
+    "trojan": 54,
     "https": 64,
     "socks5": 8,
     "http": 1,
     "hy2": 57
   },
   "test": {
-    "tested": 3236,
-    "parse_ok": 3238,
+    "tested": 3206,
+    "parse_ok": 3209,
     "parse_fail": 7,
     "parse_fail_by_proto": {
       "vless": 7
     },
-    "invalid_dropped": 2,
-    "alive": 2858,
-    "median_delay_ms": 163,
-    "min_delay_ms": 17,
-    "duration_ms": 58379,
+    "invalid_dropped": 3,
+    "alive": 2815,
+    "median_delay_ms": 156,
+    "min_delay_ms": 21,
+    "duration_ms": 54011,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,12 +38,11 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 5188,
+      "bytes": 4772,
       "count": 12,
       "protos": {
-        "trojan": 1,
-        "vmess": 7,
-        "vless": 2,
+        "vless": 6,
+        "vmess": 4,
         "ss": 2
       }
     },
@@ -95,14 +94,14 @@
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 18536,
-      "count": 58,
+      "bytes": 20804,
+      "count": 62,
       "protos": {
-        "vmess": 16,
+        "vmess": 27,
         "trojan": 7,
-        "vless": 23,
-        "ss": 11,
-        "hysteria2": 1
+        "vless": 22,
+        "hysteria2": 1,
+        "ss": 5
       }
     },
     {
@@ -122,12 +121,13 @@
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 39656,
+      "bytes": 41236,
       "count": 160,
       "protos": {
-        "ss": 123,
-        "vless": 7,
-        "vmess": 30
+        "ss": 113,
+        "vless": 11,
+        "vmess": 35,
+        "trojan": 1
       }
     },
     {
