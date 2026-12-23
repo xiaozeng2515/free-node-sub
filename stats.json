@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-23T14:24:01.169Z",
-  "raw_total": 3184,
-  "deduped_total": 3149,
+  "updated_at": "2026-12-23T15:24:01.468Z",
+  "raw_total": 3182,
+  "deduped_total": 3147,
   "output_total": 500,
   "protos": {
-    "trojan": 76,
-    "vless": 857,
-    "ss": 895,
-    "vmess": 1131,
+    "ss": 897,
+    "vless": 874,
+    "vmess": 1108,
     "hysteria2": 61,
+    "trojan": 82,
     "https": 57,
     "socks5": 11,
     "http": 1,
-    "hy2": 60
+    "hy2": 56
   },
   "test": {
-    "tested": 3127,
-    "parse_ok": 3129,
+    "tested": 3125,
+    "parse_ok": 3127,
     "parse_fail": 20,
     "parse_fail_by_proto": {
       "vless": 20
     },
     "invalid_dropped": 2,
-    "alive": 2777,
+    "alive": 2792,
     "median_delay_ms": 155,
-    "min_delay_ms": 10,
-    "duration_ms": 58880,
+    "min_delay_ms": 20,
+    "duration_ms": 55379,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,12 +38,11 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 2272,
-      "count": 7,
+      "bytes": 1528,
+      "count": 5,
       "protos": {
-        "trojan": 1,
-        "vless": 5,
-        "ss": 1
+        "ss": 2,
+        "vless": 3
       }
     },
     {
@@ -151,14 +150,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 627028,
+      "bytes": 624900,
       "count": 1994,
       "protos": {
-        "hy2": 60,
-        "ss": 304,
-        "trojan": 17,
-        "vless": 628,
-        "vmess": 985
+        "hy2": 56,
+        "ss": 305,
+        "trojan": 24,
+        "vless": 647,
+        "vmess": 962
       }
     }
   ]
