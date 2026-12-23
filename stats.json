@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-23T20:23:54.953Z",
-  "raw_total": 3137,
-  "deduped_total": 3091,
+  "updated_at": "2026-12-23T21:23:54.729Z",
+  "raw_total": 3169,
+  "deduped_total": 3123,
   "output_total": 500,
   "protos": {
-    "vless": 822,
+    "vless": 838,
     "trojan": 78,
     "vmess": 1101,
-    "hysteria2": 59,
-    "ss": 898,
+    "hysteria2": 63,
+    "ss": 910,
     "https": 62,
     "socks5": 12,
     "http": 1,
     "hy2": 58
   },
   "test": {
-    "tested": 3063,
-    "parse_ok": 3065,
-    "parse_fail": 26,
+    "tested": 3089,
+    "parse_ok": 3091,
+    "parse_fail": 32,
     "parse_fail_by_proto": {
-      "vless": 26
+      "vless": 32
     },
     "invalid_dropped": 2,
-    "alive": 2745,
-    "median_delay_ms": 156,
-    "min_delay_ms": 15,
-    "duration_ms": 49802,
+    "alive": 2765,
+    "median_delay_ms": 154,
+    "min_delay_ms": 40,
+    "duration_ms": 52991,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,10 +38,10 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 2520,
-      "count": 7,
+      "bytes": 3288,
+      "count": 9,
       "protos": {
-        "vless": 6,
+        "vless": 8,
         "trojan": 1
       }
     },
@@ -135,13 +135,13 @@
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 115888,
-      "count": 388,
+      "bytes": 124600,
+      "count": 418,
       "protos": {
-        "ss": 297,
-        "vless": 35,
+        "ss": 309,
         "vmess": 49,
-        "hysteria2": 3,
+        "vless": 49,
+        "hysteria2": 7,
         "trojan": 4
       }
     },
