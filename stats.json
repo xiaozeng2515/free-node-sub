@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-24T22:23:57.051Z",
-  "raw_total": 3088,
-  "deduped_total": 3077,
+  "updated_at": "2026-12-24T23:24:07.935Z",
+  "raw_total": 3093,
+  "deduped_total": 3082,
   "output_total": 500,
   "protos": {
-    "vless": 876,
-    "vmess": 1078,
+    "vmess": 1093,
+    "vless": 890,
     "hysteria2": 53,
-    "ss": 932,
-    "trojan": 41,
-    "https": 43,
+    "ss": 925,
+    "trojan": 34,
+    "https": 39,
     "socks5": 4,
-    "hy2": 50
+    "hy2": 44
   },
   "test": {
-    "tested": 3052,
-    "parse_ok": 3053,
-    "parse_fail": 24,
+    "tested": 3058,
+    "parse_ok": 3059,
+    "parse_fail": 23,
     "parse_fail_by_proto": {
-      "vless": 24
+      "vless": 23
     },
     "invalid_dropped": 1,
-    "alive": 2718,
-    "median_delay_ms": 160,
+    "alive": 2716,
+    "median_delay_ms": 158,
     "min_delay_ms": 17,
-    "duration_ms": 54468,
+    "duration_ms": 57463,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -37,10 +37,11 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 2608,
-      "count": 7,
+      "bytes": 2472,
+      "count": 6,
       "protos": {
-        "vless": 7
+        "vmess": 1,
+        "vless": 5
       }
     },
     {
@@ -104,12 +105,13 @@
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 3232,
-      "count": 25,
+      "bytes": 5752,
+      "count": 31,
       "protos": {
+        "https": 13,
         "socks5": 4,
-        "vless": 4,
-        "https": 17
+        "vless": 13,
+        "ss": 1
       }
     },
     {
@@ -147,14 +149,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 627232,
+      "bytes": 629952,
       "count": 1992,
       "protos": {
-        "hy2": 50,
-        "ss": 313,
-        "trojan": 13,
-        "vless": 630,
-        "vmess": 986
+        "hy2": 44,
+        "ss": 305,
+        "trojan": 6,
+        "vless": 637,
+        "vmess": 1000
       }
     }
   ]
