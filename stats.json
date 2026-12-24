@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-24T15:24:00.430Z",
-  "raw_total": 3031,
-  "deduped_total": 3025,
+  "updated_at": "2026-12-24T16:24:15.345Z",
+  "raw_total": 3075,
+  "deduped_total": 3064,
   "output_total": 500,
   "protos": {
-    "vless": 869,
-    "vmess": 1060,
+    "vless": 873,
+    "vmess": 1071,
     "hysteria2": 51,
-    "ss": 902,
+    "ss": 926,
     "trojan": 40,
     "https": 41,
     "socks5": 4,
     "hy2": 58
   },
   "test": {
-    "tested": 2999,
-    "parse_ok": 3000,
+    "tested": 3038,
+    "parse_ok": 3039,
     "parse_fail": 25,
     "parse_fail_by_proto": {
       "vless": 25
     },
     "invalid_dropped": 1,
-    "alive": 2671,
-    "median_delay_ms": 159,
-    "min_delay_ms": 11,
-    "duration_ms": 56723,
+    "alive": 2721,
+    "median_delay_ms": 151,
+    "min_delay_ms": 15,
+    "duration_ms": 55708,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -37,7 +37,7 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 2164,
+      "bytes": 2248,
       "count": 6,
       "protos": {
         "vless": 6
@@ -118,14 +118,14 @@
       "url": "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 27612,
-      "count": 136,
+      "bytes": 33500,
+      "count": 158,
       "protos": {
-        "ss": 123,
+        "ss": 140,
+        "vless": 9,
+        "vmess": 7,
         "trojan": 1,
-        "vless": 5,
-        "vmess": 5,
-        "hysteria2": 2
+        "hysteria2": 1
       }
     },
     {
@@ -133,13 +133,13 @@
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 101932,
-      "count": 365,
+      "bytes": 111408,
+      "count": 387,
       "protos": {
-        "ss": 304,
-        "vmess": 11,
+        "ss": 311,
+        "vmess": 25,
         "vless": 44,
-        "hysteria2": 5,
+        "hysteria2": 6,
         "trojan": 1
       }
     },
