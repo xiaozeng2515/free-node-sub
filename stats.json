@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:26:43.907Z",
+  "updated_at": "2026-12-26T19:28:16.422Z",
   "raw_total": 3262,
   "deduped_total": 3216,
   "output_total": 500,
@@ -21,10 +21,10 @@
       "vless": 11
     },
     "invalid_dropped": 1,
-    "alive": 2707,
-    "median_delay_ms": 171,
-    "min_delay_ms": 16,
-    "duration_ms": 59374,
+    "alive": 2706,
+    "median_delay_ms": 170,
+    "min_delay_ms": 9,
+    "duration_ms": 60676,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
