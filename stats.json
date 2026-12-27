@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-27T05:24:05.370Z",
-  "raw_total": 3327,
-  "deduped_total": 3310,
+  "updated_at": "2026-12-27T05:57:07.024Z",
+  "raw_total": 3370,
+  "deduped_total": 3353,
   "output_total": 500,
   "protos": {
-    "vless": 1030,
-    "ss": 890,
-    "vmess": 1011,
-    "hysteria2": 53,
+    "vless": 1049,
+    "ss": 909,
+    "vmess": 1013,
+    "hysteria2": 55,
     "trojan": 25,
-    "https": 224,
-    "socks5": 9,
+    "https": 223,
+    "socks5": 11,
     "http": 1,
     "hy2": 67
   },
   "test": {
-    "tested": 3286,
-    "parse_ok": 3289,
-    "parse_fail": 21,
+    "tested": 3320,
+    "parse_ok": 3323,
+    "parse_fail": 30,
     "parse_fail_by_proto": {
-      "vless": 21
+      "vless": 30
     },
     "invalid_dropped": 3,
-    "alive": 2776,
-    "median_delay_ms": 187,
-    "min_delay_ms": 9,
-    "duration_ms": 62034,
+    "alive": 2780,
+    "median_delay_ms": 226,
+    "min_delay_ms": 19,
+    "duration_ms": 67762,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -108,13 +108,14 @@
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 3064,
-      "count": 23,
+      "bytes": 4656,
+      "count": 30,
       "protos": {
-        "https": 19,
-        "vless": 2,
-        "socks5": 1,
-        "vmess": 1
+        "https": 18,
+        "socks5": 3,
+        "hysteria2": 1,
+        "ss": 3,
+        "vless": 5
       }
     },
     {
@@ -137,13 +138,13 @@
       "url": "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/shadowrocket/sub.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 116028,
-      "count": 400,
+      "bytes": 126196,
+      "count": 436,
       "protos": {
-        "ss": 301,
-        "vless": 61,
-        "vmess": 27,
-        "hysteria2": 9,
+        "ss": 317,
+        "vless": 77,
+        "vmess": 30,
+        "hysteria2": 10,
         "trojan": 2
       }
     },
