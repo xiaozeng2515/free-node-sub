@@ -1,31 +1,30 @@
 {
-  "updated_at": "2026-12-27T12:24:05.799Z",
-  "raw_total": 3367,
-  "deduped_total": 3348,
+  "updated_at": "2026-12-27T13:24:06.796Z",
+  "raw_total": 3356,
+  "deduped_total": 3293,
   "output_total": 500,
   "protos": {
-    "vless": 1122,
-    "vmess": 929,
+    "vmess": 943,
     "ss": 921,
-    "hysteria2": 53,
-    "trojan": 26,
-    "https": 219,
-    "socks5": 15,
-    "http": 1,
-    "hy2": 62
+    "vless": 1114,
+    "hysteria2": 12,
+    "trojan": 16,
+    "https": 223,
+    "socks5": 5,
+    "hy2": 59
   },
   "test": {
-    "tested": 3317,
-    "parse_ok": 3320,
-    "parse_fail": 28,
+    "tested": 3269,
+    "parse_ok": 3271,
+    "parse_fail": 22,
     "parse_fail_by_proto": {
-      "vless": 28
+      "vless": 22
     },
-    "invalid_dropped": 3,
-    "alive": 2758,
-    "median_delay_ms": 155,
-    "min_delay_ms": 41,
-    "duration_ms": 61906,
+    "invalid_dropped": 2,
+    "alive": 2712,
+    "median_delay_ms": 151,
+    "min_delay_ms": 23,
+    "duration_ms": 61633,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,12 +37,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 8512,
+      "bytes": 8900,
       "count": 20,
       "protos": {
-        "vless": 12,
-        "vmess": 6,
-        "ss": 2
+        "vmess": 9,
+        "ss": 3,
+        "vless": 8
       }
     },
     {
@@ -51,17 +50,16 @@
       "url": "https://blog.ermao.net/sub/v2ray/ermao.net",
       "ok": true,
       "format": "plain-uri",
-      "bytes": 90209,
-      "count": 640,
+      "bytes": 89266,
+      "count": 630,
       "protos": {
-        "vmess": 49,
-        "hysteria2": 42,
-        "vless": 151,
-        "ss": 167,
-        "trojan": 17,
-        "https": 205,
-        "socks5": 8,
-        "http": 1
+        "vmess": 46,
+        "hysteria2": 1,
+        "vless": 185,
+        "ss": 179,
+        "trojan": 8,
+        "https": 208,
+        "socks5": 3
       }
     },
     {
@@ -107,15 +105,14 @@
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 4232,
-      "count": 29,
+      "bytes": 4620,
+      "count": 28,
       "protos": {
-        "https": 14,
-        "socks5": 7,
-        "trojan": 1,
-        "vmess": 1,
-        "ss": 1,
-        "vless": 5
+        "vless": 7,
+        "https": 15,
+        "socks5": 2,
+        "ss": 3,
+        "vmess": 1
       }
     },
     {
@@ -153,13 +150,13 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 623736,
+      "bytes": 625456,
       "count": 1996,
       "protos": {
-        "hy2": 62,
-        "ss": 293,
-        "vless": 810,
-        "vmess": 829,
+        "hy2": 59,
+        "ss": 291,
+        "vless": 796,
+        "vmess": 848,
         "trojan": 2
       }
     }
