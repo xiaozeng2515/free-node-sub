@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T10:24:06.868Z",
-  "raw_total": 3275,
-  "deduped_total": 3249,
+  "updated_at": "2026-12-28T11:24:06.809Z",
+  "raw_total": 3277,
+  "deduped_total": 3251,
   "output_total": 500,
   "protos": {
-    "vless": 1100,
     "vmess": 949,
+    "vless": 1102,
     "hysteria2": 64,
     "ss": 821,
     "trojan": 18,
@@ -16,16 +16,16 @@
   "test": {
     "tested": 3218,
     "parse_ok": 3219,
-    "parse_fail": 30,
+    "parse_fail": 32,
     "parse_fail_by_proto": {
-      "vless": 29,
+      "vless": 31,
       "hysteria2": 1
     },
     "invalid_dropped": 1,
-    "alive": 2650,
-    "median_delay_ms": 180,
-    "min_delay_ms": 20,
-    "duration_ms": 64700,
+    "alive": 2635,
+    "median_delay_ms": 152,
+    "min_delay_ms": 30,
+    "duration_ms": 66206,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,11 +38,11 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 1648,
-      "count": 4,
+      "bytes": 2372,
+      "count": 6,
       "protos": {
-        "vless": 3,
-        "vmess": 1
+        "vmess": 1,
+        "vless": 5
       }
     },
     {
