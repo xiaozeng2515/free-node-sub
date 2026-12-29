@@ -1,31 +1,30 @@
 {
-  "updated_at": "2026-12-29T12:24:06.820Z",
-  "raw_total": 3337,
-  "deduped_total": 3324,
+  "updated_at": "2026-12-29T13:24:06.407Z",
+  "raw_total": 3395,
+  "deduped_total": 3338,
   "output_total": 500,
   "protos": {
-    "vless": 1160,
-    "vmess": 850,
+    "vless": 1175,
+    "vmess": 845,
     "hysteria2": 72,
-    "ss": 933,
-    "trojan": 14,
-    "https": 231,
-    "socks5": 8,
+    "ss": 943,
+    "trojan": 15,
+    "https": 227,
+    "socks5": 5,
     "hy2": 56
   },
   "test": {
-    "tested": 3278,
-    "parse_ok": 3280,
-    "parse_fail": 44,
+    "tested": 3305,
+    "parse_ok": 3307,
+    "parse_fail": 31,
     "parse_fail_by_proto": {
-      "vless": 43,
-      "hysteria2": 1
+      "vless": 31
     },
     "invalid_dropped": 2,
-    "alive": 2670,
-    "median_delay_ms": 161,
-    "min_delay_ms": 14,
-    "duration_ms": 64489,
+    "alive": 2707,
+    "median_delay_ms": 193,
+    "min_delay_ms": 20,
+    "duration_ms": 62371,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,7 +37,7 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 1436,
+      "bytes": 1304,
       "count": 4,
       "protos": {
         "vless": 4
@@ -49,16 +48,16 @@
       "url": "https://blog.ermao.net/sub/v2ray/ermao.net",
       "ok": true,
       "format": "plain-uri",
-      "bytes": 79364,
-      "count": 603,
+      "bytes": 90211,
+      "count": 661,
       "protos": {
-        "vmess": 38,
-        "hysteria2": 51,
-        "vless": 126,
-        "ss": 162,
-        "trojan": 7,
-        "https": 214,
-        "socks5": 5
+        "vmess": 33,
+        "hysteria2": 52,
+        "vless": 171,
+        "ss": 184,
+        "trojan": 9,
+        "https": 210,
+        "socks5": 2
       }
     },
     {
