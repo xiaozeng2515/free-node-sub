@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T01:23:59.159Z",
+  "updated_at": "2026-12-30T01:59:17.888Z",
   "raw_total": 3319,
   "deduped_total": 3267,
   "output_total": 500,
   "protos": {
     "vless": 1123,
     "trojan": 15,
-    "hysteria2": 67,
+    "hysteria2": 68,
     "vmess": 831,
     "ss": 940,
-    "https": 227,
-    "socks5": 8,
+    "https": 221,
+    "socks5": 13,
     "hy2": 56
   },
   "test": {
@@ -21,10 +21,10 @@
       "vless": 24
     },
     "invalid_dropped": 2,
-    "alive": 2656,
-    "median_delay_ms": 179,
-    "min_delay_ms": 14,
-    "duration_ms": 55851,
+    "alive": 2669,
+    "median_delay_ms": 170,
+    "min_delay_ms": 10,
+    "duration_ms": 56905,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -103,12 +103,13 @@
       "url": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 4484,
+      "bytes": 4180,
       "count": 28,
       "protos": {
-        "https": 21,
-        "socks5": 1,
+        "hysteria2": 1,
+        "https": 15,
         "vless": 5,
+        "socks5": 6,
         "ss": 1
       }
     },
