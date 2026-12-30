@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-30T03:24:02.453Z",
+  "updated_at": "2026-12-30T04:24:05.435Z",
   "raw_total": 3308,
-  "deduped_total": 3256,
+  "deduped_total": 3300,
   "output_total": 500,
   "protos": {
-    "ss": 949,
-    "vmess": 834,
-    "vless": 1104,
-    "hysteria2": 67,
+    "vless": 1137,
+    "vmess": 839,
+    "ss": 954,
+    "hysteria2": 68,
     "trojan": 12,
     "https": 221,
     "socks5": 13,
     "hy2": 56
   },
   "test": {
-    "tested": 3232,
-    "parse_ok": 3234,
-    "parse_fail": 22,
+    "tested": 3270,
+    "parse_ok": 3272,
+    "parse_fail": 28,
     "parse_fail_by_proto": {
-      "vless": 22
+      "vless": 28
     },
     "invalid_dropped": 2,
-    "alive": 2663,
-    "median_delay_ms": 179,
-    "min_delay_ms": 9,
-    "duration_ms": 63124,
+    "alive": 2685,
+    "median_delay_ms": 208,
+    "min_delay_ms": 33,
+    "duration_ms": 61573,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -37,12 +37,12 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 3920,
+      "bytes": 4240,
       "count": 11,
       "protos": {
-        "ss": 6,
+        "vless": 5,
         "vmess": 3,
-        "vless": 2
+        "ss": 3
       }
     },
     {
@@ -90,12 +90,13 @@
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
       "ok": true,
       "format": "base64",
-      "bytes": 16340,
+      "bytes": 17152,
       "count": 52,
       "protos": {
-        "vless": 31,
-        "ss": 15,
-        "vmess": 6
+        "vless": 34,
+        "ss": 12,
+        "vmess": 5,
+        "hysteria2": 1
       }
     },
     {
