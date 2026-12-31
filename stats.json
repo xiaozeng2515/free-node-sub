@@ -1,31 +1,30 @@
 {
-  "updated_at": "2026-12-31T00:24:26.756Z",
-  "raw_total": 3253,
-  "deduped_total": 3228,
+  "updated_at": "2026-12-31T01:24:14.673Z",
+  "raw_total": 3212,
+  "deduped_total": 3162,
   "output_total": 500,
   "protos": {
-    "ss": 885,
-    "vless": 1154,
-    "vmess": 805,
+    "vless": 1116,
+    "trojan": 12,
+    "vmess": 800,
     "hysteria2": 79,
-    "trojan": 9,
-    "https": 235,
-    "socks5": 4,
-    "http": 1,
+    "ss": 860,
+    "https": 231,
+    "socks5": 8,
     "hy2": 56
   },
   "test": {
-    "tested": 3179,
-    "parse_ok": 3184,
-    "parse_fail": 44,
+    "tested": 3123,
+    "parse_ok": 3128,
+    "parse_fail": 34,
     "parse_fail_by_proto": {
-      "vless": 44
+      "vless": 34
     },
     "invalid_dropped": 5,
-    "alive": 2507,
-    "median_delay_ms": 161,
+    "alive": 2495,
+    "median_delay_ms": 152,
     "min_delay_ms": 17,
-    "duration_ms": 79860,
+    "duration_ms": 72454,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -38,11 +37,11 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 2460,
-      "count": 7,
+      "bytes": 6876,
+      "count": 20,
       "protos": {
-        "ss": 1,
-        "vless": 6
+        "vless": 19,
+        "trojan": 1
       }
     },
     {
@@ -50,17 +49,16 @@
       "url": "https://blog.ermao.net/sub/v2ray/ermao.net",
       "ok": true,
       "format": "plain-uri",
-      "bytes": 89820,
-      "count": 659,
+      "bytes": 78153,
+      "count": 601,
       "protos": {
-        "vmess": 27,
-        "hysteria2": 51,
-        "vless": 183,
-        "ss": 176,
-        "trojan": 5,
-        "https": 214,
-        "socks5": 2,
-        "http": 1
+        "vmess": 19,
+        "hysteria2": 53,
+        "vless": 150,
+        "ss": 156,
+        "trojan": 7,
+        "https": 210,
+        "socks5": 6
       }
     },
     {
@@ -79,11 +77,13 @@
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 6344,
-      "count": 18,
+      "bytes": 8116,
+      "count": 22,
       "protos": {
-        "vless": 15,
-        "ss": 3
+        "vless": 19,
+        "ss": 1,
+        "trojan": 1,
+        "vmess": 1
       }
     },
     {
