@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:24:19.107Z",
+  "updated_at": "2026-12-31T08:24:15.383Z",
   "raw_total": 3170,
   "deduped_total": 3120,
   "output_total": 500,
@@ -21,10 +21,10 @@
       "vless": 32
     },
     "invalid_dropped": 5,
-    "alive": 2452,
-    "median_delay_ms": 156,
-    "min_delay_ms": 20,
-    "duration_ms": 72002,
+    "alive": 2444,
+    "median_delay_ms": 136,
+    "min_delay_ms": 39,
+    "duration_ms": 72432,
     "concurrency": 50,
     "retries": 1,
     "timeout_ms": 5000,
@@ -37,7 +37,7 @@
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
       "ok": true,
       "format": "base64",
-      "bytes": 2124,
+      "bytes": 1988,
       "count": 6,
       "protos": {
         "vless": 5,
